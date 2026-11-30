@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A small 3 x 3 board holding a long-corner piece, with the game's flower beside it, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frame -->
+    <path
+        android:fillColor="#3D1029"
+        android:pathData="M32,26h44a6,6 0,0 1,6 6v44a6,6 0,0 1,-6 6h-44a6,6 0,0 1,-6 -6v-44a6,6 0,0 1,6 -6z" />
+    <!-- Ground between the squares -->
+    <path
+        android:fillColor="#C99BB0"
+        android:pathData="M29,29h50v50h-50z" />
+    <!-- Empty squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46.5,29h15v15h-15z M64,29h15v15h-15z M46.5,46.5h15v15h-15z M64,46.5h15v15h-15z M64,64h15v15h-15z" />
+    <!-- The piece: three down and one across -->
+    <path
+        android:fillColor="#3D1029"
+        android:pathData="M29,29h15v15h-15z M29,46.5h15v15h-15z M29,64h15v15h-15z M46.5,64h15v15h-15z" />
+    <!-- The flower over the four empty squares at the top right -->
+    <group
+        android:scaleX="1.1"
+        android:scaleY="1.1"
+        android:translateX="49.55"
+        android:translateY="32.05">
+        <path
+            android:fillColor="#EE7FA8"
+            android:pathData="M8,6.5a4,4 0,1 0,8 0a4,4 0,1 0,-8 0z M13.2,10.3a4,4 0,1 0,8 0a4,4 0,1 0,-8 0z M11.2,16.4a4,4 0,1 0,8 0a4,4 0,1 0,-8 0z M4.8,16.4a4,4 0,1 0,8 0a4,4 0,1 0,-8 0z M2.8,10.3a4,4 0,1 0,8 0a4,4 0,1 0,-8 0z" />
+        <path
+            android:fillColor="#FFD166"
+            android:pathData="M9.4,12a2.6,2.6 0,1 0,5.2 0a2.6,2.6 0,1 0,-5.2 0z" />
+    </group>
+</vector>

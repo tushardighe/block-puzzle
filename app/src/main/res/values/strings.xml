@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Block Puzzle</string>
+
+    <!-- The game screen (PRD 5). Numbers are passed in as text so they stay Western numerals. -->
+    <string name="title">Block puzzle</string>
+    <string name="undo">Undo</string>
+    <string name="help_me">Help me</string>
+    <string name="new_game">New game</string>
+    <!-- %1$s is the number of lines cleared so far. -->
+    <string name="lines_count">Lines: %1$s</string>
+    <string name="now_tap_board">Now tap the board.</string>
+    <string name="tap_again">Tap it again to place it.</string>
+    <string name="does_not_fit">It does not fit there. Try another spot.</string>
+    <string name="choose_first">Choose a piece first.</string>
+    <string name="cleared_one">Lovely! A line cleared.</string>
+    <string name="cleared_many">Lovely! %1$s lines cleared.</string>
+    <string name="fits_here">It fits here. Tap it to place it.</string>
+    <string name="well_played">Well played!</string>
+    <string name="finished_one">No more room on the board. You cleared 1 line.</string>
+    <string name="finished_many">No more room on the board. You cleared %1$s lines.</string>
+    <string name="new_game_question">Start a new game?</string>
+    <string name="new_game_warning">This game will be cleared.</string>
+    <string name="keep_playing">Keep playing</string>
+    <string name="board">Board</string>
+    <!-- %1$s is 1, 2 or 3. -->
+    <string name="piece">Piece %1$s</string>
+
+    <!-- The Setup screen (PRD 7), seen only by the admin. -->
+    <string name="setup_title">Setup</string>
+    <string name="setup_intro">Options are changed in a Google Sheet, in a tab named Blocks with two columns: setting and value. Share the sheet as \"Anyone with the link can view\", then paste its link here.</string>
+    <string name="setup_link_label">Settings sheet link</string>
+    <string name="setup_save">Save</string>
+    <string name="setup_refresh">Refresh now</string>
+    <string name="setup_status">Status</string>
+    <string name="setup_current">Current settings</string>
+    <string name="setup_back">Back to the game</string>
+
+    <string name="status_no_link">No sheet link is saved. The game is using the default settings.</string>
+    <string name="status_fetching">Reading the sheet…</string>
+    <string name="status_never">The sheet has not been read yet.</string>
+    <!-- %1$s is a date and time. -->
+    <string name="status_last_read">Last read from the sheet: %1$s</string>
+    <string name="status_using_last">The game is still using the settings from that time.</string>
+    <string name="error_bad_link">This is not a Google Sheets link. Copy the link from the Share button of the sheet.</string>
+    <string name="error_unreachable">The sheet could not be reached. Check the Wi-Fi and try again.</string>
+    <string name="error_not_shared">The link did not open a sheet. Check the link, and that the sheet is shared as \"Anyone with the link can view\".</string>
+    <string name="error_no_tab">The sheet opened, but no settings were found. It needs a tab named Blocks with the setting names in the first column.</string>
+
+    <string name="source_sheet">From the sheet</string>
+    <string name="source_default">Default</string>
+    <!-- %1$s is what the sheet says, %2$s the list of allowed values. -->
+    <string name="source_rejected">Default. The sheet says \"%1$s\", which is not allowed. Use one of: %2$s.</string>
+    <string name="source_blank">Default. The sheet\'s value reads as empty. Use one of: %1$s.</string>
+</resources>
